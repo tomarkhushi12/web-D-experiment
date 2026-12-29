@@ -1,0 +1,25 @@
+
+<html>
+<head>
+<title>Responsive Product Grid</title>
+<style>
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:20px}
+.card{border:1px solid #ccc;padding:20px;text-align:center}
+@media(max-width:1024px){
+.grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<h2 align="center">Products</h2>
+<div class="grid">
+<div class="card">Product 1<br>Rs. 999</div>
+<div class="card">Product 2<br>Rs. 1,499</div>
+<div class="card">Product 3<br>Rs. 1,999</div>
+<div class="card">Product 4<br>Rs. 2,499</div>
+</div>
+</body>
+</html>
